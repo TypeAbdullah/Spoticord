@@ -10,6 +10,10 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
+compose.resources {
+    packageOfResClass = "com.music.spoticord.sharedui.resources"
+}
+
 kotlin {
     androidTarget {
         compilerOptions {
