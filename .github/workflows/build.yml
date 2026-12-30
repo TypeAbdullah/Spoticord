@@ -22,10 +22,23 @@ jobs:
 
       - uses: ./.github/actions/setup
 
-      - name: Build Debug APK
+      - name: Build Native Core (Rust + Bungee)
         run: |
           chmod +x gradlew
-          ./gradlew :app:assembleDebug -Psquare.allAbis=true --stacktrace
+          ./gradlew :app:cargoBuild :app:fetchBungee -Psquare.allAbis=true --console=plain > native-build.log 2>&1 || (tail -n 120 native-build.log && exit 1)
+
+      - name: Build Debug APK
+        run: |
+          ./gradlew :app:assembleDebug -Psquare.allAbis=true --console=plain > gradle-build.log 2>&1 || (tail -n 150 gradle-build.log && exit 1)
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: build-logs-${{ github.sha }}
+          path: |
+            native-build.log
+            gradle-build.log
+          retention-days: 7
 
       - uses: actions/upload-artifact@v4
         with:
