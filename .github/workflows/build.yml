@@ -1,0 +1,34 @@
+name: Build
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ./.github/actions/setup
+
+      - name: Build Debug APK
+        run: ./gradlew :app:assembleDebug -Psquare.allAbis=true --stacktrace
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spoticord-debug-${{ github.sha }}
+          path: |
+            app/build/outputs/apk/debug/*.apk
+          retention-days: 14
+          if-no-files-found: error
