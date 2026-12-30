@@ -6,7 +6,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import androidx.core.content.FileProvider
-import com.music.bitchord.BuildConfig
+import com.music.spoticord.BuildConfig
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date

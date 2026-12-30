@@ -2,7 +2,7 @@ package dev.lelonio.square.data
 
 import android.content.Context
 import androidx.annotation.StringRes
-import com.music.bitchord.R
+import com.music.spoticord.R
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

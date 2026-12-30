@@ -2,7 +2,7 @@ package dev.lelonio.square.data
 
 import android.content.res.Resources
 import android.util.Base64
-import com.music.bitchord.R
+import com.music.spoticord.R
 import dev.lelonio.square.ui.MainViewModel.ArtistPage
 import dev.lelonio.square.ui.MainViewModel.ArtistRelease
 import kotlinx.coroutines.Dispatchers

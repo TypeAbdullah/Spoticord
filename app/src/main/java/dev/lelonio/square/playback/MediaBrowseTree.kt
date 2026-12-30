@@ -16,7 +16,7 @@ import androidx.media3.session.SessionResult
 import com.google.common.collect.ImmutableList
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
-import com.music.bitchord.R
+import com.music.spoticord.R
 import dev.lelonio.square.SquareApplication
 import dev.lelonio.square.data.Catalog
 import dev.lelonio.square.data.CatalogTrack

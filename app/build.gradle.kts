@@ -29,7 +29,7 @@ val signing = Properties().apply {
 }
 
 android {
-    namespace = "com.music.bitchord"
+    namespace = "com.music.spoticord"
     compileSdk = 37
     ndkVersion = ndkVersionForCargo
 

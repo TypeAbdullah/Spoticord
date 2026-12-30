@@ -42,7 +42,7 @@ kotlin {
 }
 
 android {
-    namespace = "com.music.bitchord.shared"
+    namespace = "com.music.spoticord.shared"
     compileSdk = 36
     defaultConfig {
         minSdk = 26

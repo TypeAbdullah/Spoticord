@@ -4,7 +4,7 @@ import android.app.ActivityManager
 import android.content.Context
 import android.os.Build
 import androidx.annotation.StringRes
-import com.music.bitchord.R
+import com.music.spoticord.R
 import dev.lelonio.square.ui.glass.GlassEffectConfig
 import dev.lelonio.square.ui.glass.GlassStyle
 import kotlinx.coroutines.flow.MutableStateFlow

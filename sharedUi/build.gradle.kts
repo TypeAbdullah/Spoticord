@@ -55,7 +55,7 @@ kotlin {
 }
 
 android {
-    namespace = "com.music.bitchord.sharedui"
+    namespace = "com.music.spoticord.sharedui"
     compileSdk = 36
     defaultConfig {
         minSdk = 26

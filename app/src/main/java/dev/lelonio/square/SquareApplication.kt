@@ -33,7 +33,7 @@ import java.util.Locale
 import java.util.concurrent.TimeUnit
 
 /**
- * Spotify Premium core container, inherited by [com.music.bitchord.BitChordApplication]
+ * Spotify Premium core container, inherited by [com.music.spoticord.SpoticordApplication]
  * so Square's librespot, Soloist, OAuth, and Spotify services run natively inside Spoticord.
  */
 open class SquareApplication : Application() {
@@ -80,7 +80,7 @@ open class SquareApplication : Application() {
             nativeToken = { NativeBridge.accessToken() },
             baseClient = sharedHttpClient,
             countryProvider = { userCountry },
-            debug = com.music.bitchord.BuildConfig.DEBUG,
+            debug = com.music.spoticord.BuildConfig.DEBUG,
         )
     }
 

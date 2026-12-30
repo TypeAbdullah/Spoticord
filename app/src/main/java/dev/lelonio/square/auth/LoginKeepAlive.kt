@@ -9,7 +9,7 @@ import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
-import com.music.bitchord.R
+import com.music.spoticord.R
 
 /**
  * Keeps the app awake while the listener signs in to Spotify in the browser.

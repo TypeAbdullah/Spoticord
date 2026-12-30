@@ -7,7 +7,7 @@ import android.content.IntentFilter
 import android.media.MediaDrm
 import android.util.Base64
 import androidx.core.content.ContextCompat
-import com.music.bitchord.BuildConfig
+import com.music.spoticord.BuildConfig
 import dev.lelonio.square.nativecore.NativeBridge
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
