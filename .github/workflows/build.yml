@@ -23,7 +23,9 @@ jobs:
       - uses: ./.github/actions/setup
 
       - name: Build Debug APK
-        run: ./gradlew :app:assembleDebug -Psquare.allAbis=true --stacktrace
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleDebug -Psquare.allAbis=true --stacktrace
 
       - uses: actions/upload-artifact@v4
         with:
