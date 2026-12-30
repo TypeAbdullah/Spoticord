@@ -183,10 +183,6 @@ object Http {
         .retryOnConnectionFailure(true)
         .dispatcher(Dispatcher(dispatcherExecutor).apply { maxRequestsPerHost = 16 })
         .connectionPool(ConnectionPool(16, 5, TimeUnit.MINUTES))
-        // YouTube on IPv4 only, on networks where the families split its link
-        // from its media; everything else resolves as the system does.
-        .dns(YouTubeAddressFamily.dns)
-        .addInterceptor(YouTubeAddressFamily.connectGuard)
         // The selector is asked once per connection, so a proxy change takes
         // effect for new connections without rebuilding every client that was
         // derived from this one.
